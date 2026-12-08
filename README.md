@@ -6,7 +6,7 @@
 
 One deadpan office joke: the break-room coffee machine is out of order, and someone agrees with it. `main.py` writes the line to `/output/entry.txt` for make.fun's The Office One-Liner Open bounty.
 
-> The office coffee machine has a sign: 'Out of order.' Someone taped a second sign underneath it: 'Same.'
+> The office coffee machine has a sign: 'Out of order.' Someone taped a second sign underneath it: 'Same. — Dave, 9:04 AM.'
 
 ## Why this line
 
@@ -14,6 +14,7 @@ Mock-judged against the judge's brief (board is blind, so judged on the publishe
 
 1. **Squarely office life** — a coffee run / break-room scene, no drift off subject.
 2. **Earned twist** — the second sign reframes the first: the machine is out of order, and so is the coworker. The punch lands on a detail, not on a pun that explains itself.
+3. **One concrete detail** — the revision signs the second sign: "— Dave, 9:04 AM." The bare "Same." was the most predictable one-word reply in the language, a stock internet reaction; the signature makes it a real coworker at the exact minute of the morning coffee run, overheard rather than written.
 3. **Fresh** — no stock lines ("circling back", "per my last email", "thinking outside the box"); the "Same." beat is not a joke anyone has already heard in a meeting.
 4. **Tight** — every word pulls toward the punch; no throat-clearing setup.
 5. **Real coworker voice** — reads like something overheard taped to a machine in a break room, not written at a desk.

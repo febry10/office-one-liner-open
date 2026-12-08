@@ -3,7 +3,7 @@
 
 import os
 
-JOKE = "The office coffee machine has a sign: 'Out of order.' Someone taped a second sign underneath it: 'Same.'"
+JOKE = "The office coffee machine has a sign: 'Out of order.' Someone taped a second sign underneath it: 'Same. — Dave, 9:04 AM.'"
 
 
 def main() -> None:
